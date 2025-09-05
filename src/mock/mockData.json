@@ -1,0 +1,136 @@
+{
+  "name": "John Doe",
+  "email": "john.doe@example.com",
+  "age": 28,
+  "isActive": true,
+  "bio": "A passionate developer who loves building amazing applications with modern technologies. Always eager to learn new things and solve complex problems.",
+  "website": "https://johndoe.dev",
+  "hobbies": [
+    "reading",
+    "hiking",
+    "photography",
+    "cooking"
+  ],
+  "address": {
+    "street": "123 Main Street",
+    "city": "New York",
+    "state": "NY",
+    "zipCode": "10001",
+    "country": "USA"
+  },
+  "skills": [
+    {
+      "name": "JavaScript",
+      "level": "Expert",
+      "yearsOfExperience": 5,
+      "isCertified": true,
+      "description": "Advanced JavaScript including ES6+, TypeScript, and modern frameworks"
+    },
+    {
+      "name": "React",
+      "level": "Advanced",
+      "yearsOfExperience": 3,
+      "isCertified": false,
+      "description": "React with hooks, context, and state management"
+    },
+    {
+      "name": "Node.js",
+      "level": "Intermediate",
+      "yearsOfExperience": 2,
+      "isCertified": true,
+      "description": "Backend development with Express and REST APIs"
+    }
+  ],
+  "projects": [
+    {
+      "title": "E-commerce Platform",
+      "description": "A full-stack e-commerce application built with React, Node.js, and MongoDB",
+      "technologies": ["React", "Node.js", "MongoDB", "Express"],
+      "startDate": "2023-01-15",
+      "endDate": "2023-06-30",
+      "isCompleted": true,
+      "githubUrl": "https://github.com/johndoe/ecommerce",
+      "liveUrl": "https://ecommerce.johndoe.dev",
+      "teamSize": 4,
+      "budget": 15000
+    },
+    {
+      "title": "Task Management App",
+      "description": "A collaborative task management application with real-time updates",
+      "technologies": ["React", "Firebase", "Tailwind CSS"],
+      "startDate": "2023-08-01",
+      "endDate": "2023-10-15",
+      "isCompleted": true,
+      "githubUrl": "https://github.com/johndoe/taskmanager",
+      "liveUrl": "https://tasks.johndoe.dev",
+      "teamSize": 2,
+      "budget": 5000
+    }
+  ],
+  "education": {
+    "degree": "Bachelor of Science in Computer Science",
+    "university": "MIT",
+    "graduationYear": 2020,
+    "gpa": 8,
+    "relevantCourses": [
+      "Data Structures and Algorithms",
+      "Database Systems",
+      "Software Engineering",
+      "Web Development"
+    ]
+  },
+  "workExperience": [
+    {
+      "company": "TechCorp Inc.",
+      "position": "Senior Frontend Developer",
+      "startDate": "2021-03-01",
+      "endDate": null,
+      "isCurrent": true,
+      "salary": 95000,
+      "responsibilities": [
+        "Lead frontend development team of 5 developers",
+        "Architect and implement scalable React applications",
+        "Mentor junior developers and conduct code reviews",
+        "Collaborate with UX/UI designers and product managers"
+      ],
+      "achievements": [
+        "Reduced page load time by 40%",
+        "Implemented CI/CD pipeline reducing deployment time by 60%",
+        "Received Employee of the Year award in 2023"
+      ]
+    },
+    {
+      "company": "StartupXYZ",
+      "position": "Full Stack Developer",
+      "startDate": "2020-06-01",
+      "endDate": "2021-02-28",
+      "isCurrent": false,
+      "salary": 75000,
+      "responsibilities": [
+        "Developed and maintained web applications",
+        "Worked with React, Node.js, and PostgreSQL",
+        "Participated in agile development process"
+      ],
+      "achievements": [
+        "Built MVP in 3 months",
+        "Successfully launched product to 1000+ users"
+      ]
+    }
+  ],
+  "socialMedia": {
+    "linkedin": "https://linkedin.com/in/johndoe",
+    "twitter": "https://twitter.com/johndoe",
+    "github": "https://github.com/johndoe",
+    "portfolio": "https://johndoe.dev"
+  },
+  "preferences": {
+    "theme": "dark",
+    "notifications": {
+      "email": true,
+      "push": false,
+      "sms": false
+    },
+    "language": "en",
+    "timezone": "America/New_York"
+  }
+}
